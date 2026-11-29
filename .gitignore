@@ -1,0 +1,34 @@
+# Simulation, Synthesis, and Vivado Outputs
+build/
+reports/
+synth/
+xsim.dir/
+.Xil/
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+*.vcd
+*.fst
+
+# Vivado Project & Block Design Generated Clutter (keep .tcl and source .v/.sv/.xdc)
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+
+# Generated Test Vectors (keep the official NIST KAT file)
+vectors/core_kat.txt
+vectors/core_ext.txt
+vectors/engine_directed.txt
+vectors/engine_random.txt
+
+# Python & OS Clutter
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.vscode/
