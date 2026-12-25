@@ -4,6 +4,7 @@ reports/
 synth/
 xsim.dir/
 .Xil/
+clockInfo.txt
 *.jou
 *.log
 *.pb
@@ -11,6 +12,9 @@ xsim.dir/
 *.str
 *.vcd
 *.fst
+*.dcp
+*.ltx
+*.xpe
 
 # Vivado Project & Block Design Generated Clutter (keep .tcl and source .v/.sv/.xdc)
 *.cache/
@@ -19,6 +23,7 @@ xsim.dir/
 *.runs/
 *.sim/
 *.gen/
+.jobs/
 
 # Generated Test Vectors (keep the official NIST KAT file)
 vectors/core_kat.txt
